@@ -69,7 +69,7 @@ A mobile application designed to provide personalized nutrition analysis, meal r
 
 A mobile application project developed to support bus-related functionality.
 
-**Technologies:** Add the actual technologies used in this project.
+**Technologies:** Java, Spring Boot, MySQL, Spring Data JPA, RESTful APIs.
 
 [View Project](https://github.com/tpramuditha/ByBus.git)
 
