@@ -71,7 +71,7 @@ A mobile application project developed to support bus-related functionality.
 
 **Technologies:** Add the actual technologies used in this project.
 
-[View Project](https://github.com/tpramuditha/By-Bus-application)
+[View Project](https://github.com/tpramuditha/ByBus.git)
 
 ---
 
